@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lmwressj.github.io/siteindex-hth-com-cn/sitemap.xml

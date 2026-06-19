@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>华体会 · 产品说明页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f9f7f3;
+            font-family: 'Georgia', 'Times New Roman', '宋体', 'SimSun', serif;
+            color: #2e2b28;
+            line-height: 1.8;
+            padding: 2rem 1.5rem;
+        }
+
+        .page {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #fffcf9;
+            padding: 3rem 2.5rem;
+            border-radius: 2px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 400;
+            letter-spacing: 1px;
+            border-left: 4px solid #b7a99a;
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+            color: #3d342e;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #7b7167;
+            margin-top: -0.6rem;
+            margin-bottom: 2.2rem;
+            font-style: italic;
+            border-bottom: 1px solid #e5ddd4;
+            padding-bottom: 0.8rem;
+        }
+
+        .hero-text {
+            background: #f4efe8;
+            padding: 1.8rem 2rem;
+            border-radius: 1px;
+            margin-bottom: 2.2rem;
+            font-size: 1.05rem;
+            color: #3a3430;
+        }
+
+        .hero-text p {
+            margin-bottom: 0.8rem;
+        }
+
+        .hero-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 400;
+            margin-top: 2.5rem;
+            margin-bottom: 0.8rem;
+            color: #4a403a;
+            border-bottom: 1px dashed #ddd3c9;
+            padding-bottom: 0.4rem;
+        }
+
+        .feature-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin: 1.8rem 0;
+        }
+
+        .feature-card {
+            flex: 1 1 200px;
+            background: #f8f4ef;
+            padding: 1.5rem 1.2rem;
+            border-left: 3px solid #c4b5a6;
+        }
+
+        .feature-card h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            margin-bottom: 0.6rem;
+            color: #4d423b;
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: #5b5249;
+        }
+
+        .quote-block {
+            background: #efe9e1;
+            padding: 1.5rem 2rem;
+            margin: 2rem 0;
+            border-radius: 1px;
+            font-style: normal;
+            border-left: 6px solid #b7a99a;
+        }
+
+        .quote-block p {
+            margin-bottom: 0.5rem;
+        }
+
+        .tip-box {
+            background: #f3efe9;
+            border: 1px solid #d9cfc3;
+            padding: 1.2rem 1.8rem;
+            margin: 1.8rem 0;
+            font-size: 0.95rem;
+            color: #4b4139;
+            border-radius: 1px;
+        }
+
+        .tip-box strong {
+            color: #4f3f33;
+            font-weight: 600;
+        }
+
+        .faq-item {
+            margin: 1rem 0 1.8rem 0;
+        }
+
+        .faq-item h4 {
+            font-weight: 500;
+            font-size: 1.05rem;
+            margin-bottom: 0.3rem;
+            color: #4d423b;
+        }
+
+        .faq-item p {
+            font-size: 0.95rem;
+            color: #5f554b;
+            padding-left: 0.5rem;
+        }
+
+        a {
+            color: #6b5c4e;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            text-decoration-thickness: 0.5px;
+            transition: color 0.2s;
+        }
+
+        a:hover {
+            color: #3d2f26;
+            text-decoration-thickness: 1.5px;
+        }
+
+        .footer-note {
+            margin-top: 3rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #e5ddd4;
+            font-size: 0.85rem;
+            color: #8f847a;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 1rem 0.8rem;
+            }
+            .page {
+                padding: 1.8rem 1.2rem;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+            .feature-grid {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .hero-text {
+                padding: 1.2rem 1.2rem;
+            }
+            .quote-block {
+                padding: 1rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>华体会 · 主题产品说明</h1>
+        <div class="subhead">一份关于内容、使用场景与思考的整理</div>
+
+        <!-- hero 摘要 -->
+        <div class="hero-text">
+            <p>在众多平台与信息流的交汇处，<strong>华体会</strong>所指向的，并非某种单一的浏览方式，而是一类围绕特定主题展开的内容集合。它更像一个站点——聚合筛选、呈现节奏、以及阅读后的余味，共同构成了它的轮廓。</p>
+            <p>这份说明试图以克制的视角，描述它的产品形态、可用的场景，以及一些朴素的使用建议。不夸大，不绕弯，只把话讲清楚。</p>
+        </div>
+
+        <!-- 亮点：产品特征 -->
+        <h2>产品亮点</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>主题化聚合</h3>
+                <p>并非碎片堆砌，而是围绕一条主线筛选内容，让信息之间有呼应，有递进。</p>
+            </div>
+            <div class="feature-card">
+                <h3>低噪界面</h3>
+                <p>减少不必要的弹窗、横幅与强提醒，把注意力留在内容本身，而非交互花招上。</p>
+            </div>
+            <div class="feature-card">
+                <h3>节奏可控</h3>
+                <p>阅读顺序、段落密度、跳转路径都由使用者自己把握，不被算法推着走。</p>
+            </div>
+        </div>
+
+        <!-- 引用块 / 叙述感 -->
+        <div class="quote-block">
+            <p>「有些网站你进去之后，不知道该点哪里，也不知道自己为什么要来。但好的内容站点会给你一种感觉——你本来就想待在这里，只是刚好找到了入口。」</p>
+            <p style="text-align:right; margin-top:0.6rem; font-size:0.9rem; color:#7b6f64;">—— 某位使用者的笔记</p>
+        </div>
+
+        <!-- 使用建议 -->
+        <h2>使用场景与建议</h2>
+        <p style="margin-bottom:0.8rem;">如果你恰好对<a href="https://siteindex-hth.com.cn" style="text-decoration:underline; font-weight:500;">华体会</a>背后的主题内容感兴趣，以下三种方式或许可以让访问更有效率：</p>
+        <ul style="margin-left:1.6rem; margin-bottom:1.5rem; color:#4d423b; list-style-type:square;">
+            <li style="margin-bottom:0.4rem;"><strong>集中浏览</strong> —— 留出二十分钟左右，从头到尾顺着页面顺序读下去，不跳转，不切屏，感受内容的编排逻辑。</li>
+            <li style="margin-bottom:0.4rem;"><strong>按需查阅</strong> —— 如果你有明确想了解的子话题，可以直接使用站内索引或目录定位，不必通读全文。</li>
+            <li style="margin-bottom:0.4rem;"><strong>间歇返回</strong> —— 不必一次读完。好的内容经得起反复回看，间隔几天再打开，可能注意到之前忽略的细节。</li>
+        </ul>
+
+        <!-- 提示框 可信克制的访问说明 -->
+        <div class="tip-box">
+            <strong>提示：</strong> 访问网站时，请留意内容本身的时效与出处。任何平台都会更新迭代，建议结合自己的判断来理解所读到的信息。<a href="https://siteindex-hth.com.cn">华体会</a>作为内容入口，本身不替代独立思考。保持适度浏览，比什么都重要。
+        </div>
+
+        <!-- FAQ 摘要 -->
+        <h2>常见疑问摘要</h2>
+        <div class="faq-item">
+            <h4>这个站点适合哪些人？</h4>
+            <p>对特定主题有长期兴趣、愿意花时间深入阅读的人。不适合只想快速刷几条碎片信息就走的使用者。</p>
+        </div>
+        <div class="faq-item">
+            <h4>需要注册或登录吗？</h4>
+            <p>当前版本不需要。直接通过链接进入<a href="https://siteindex-hth.com.cn">华体会</a>即可浏览主要内容。部分互动功能若后续开放，会有明确提示。</p>
+        </div>
+        <div class="faq-item">
+            <h4>内容多久更新一次？</h4>
+            <p>没有固定的更新承诺，更看重内容质量而非刷新频率。有时一周内有多次补充，有时会间隔稍长。</p>
+        </div>
+
+        <!-- 结尾 -->
+        <div class="footer-note">
+            <p>以上内容仅为产品说明，不构成任何形式的推荐或保证。网站链接指向 <a href="https://siteindex-hth.com.cn">华体会</a>，请根据自身情况决定是否浏览。</p>
+            <p style="margin-top:0.6rem;">—— 页面信息仅供参考，内容方向随时间自然调整。</p>
+        </div>
+    </div>
+</body>
+</html>
