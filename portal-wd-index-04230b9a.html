@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>问鼎娱乐 · 稳定接入与平台导览</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f2f4f8;
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: #1e2a3a;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 深色头图 */
+    .hero {
+      background: linear-gradient(145deg, #0b1420 0%, #1b273f 70%, #253141 100%);
+      padding: 4rem 2rem 3.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 3px solid #e3b34c;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: -30%;
+      right: -10%;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(227, 179, 76, 0.12) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 500;
+      letter-spacing: 3px;
+      color: #ecebe4;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+      margin-bottom: 0.8rem;
+    }
+
+    .hero .sub {
+      color: #b8c4d4;
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto;
+      border-top: 1px solid rgba(227, 179, 76, 0.4);
+      padding-top: 1.2rem;
+      display: inline-block;
+    }
+
+    .hero .sub i {
+      font-style: normal;
+      background: rgba(227, 179, 76, 0.2);
+      padding: 0.1rem 0.6rem;
+      border-radius: 12px;
+      color: #e3b34c;
+    }
+
+    /* 浅色正文区域 */
+    .main-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 3rem 1.8rem 2rem;
+    }
+
+    .intro-card {
+      background: #ffffff;
+      border-radius: 18px;
+      padding: 2.2rem 2.5rem;
+      margin-bottom: 2.2rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+      transition: box-shadow 0.2s;
+    }
+
+    .intro-card:hover {
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    }
+
+    .intro-card h2 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #1f2b3e;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid #e3b34c;
+      display: inline-block;
+    }
+
+    .intro-card p {
+      margin-top: 0.6rem;
+      font-size: 0.98rem;
+      color: #2c3a4d;
+    }
+
+    .intro-card a {
+      color: #c48a28;
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px dotted #e3b34c;
+      transition: color 0.15s, border-color 0.15s;
+    }
+
+    .intro-card a:hover {
+      color: #9f6d1b;
+      border-bottom: 1px solid #9f6d1b;
+    }
+
+    .feature-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1.4rem 0 0.6rem;
+    }
+
+    .feature-item {
+      background: #f6f8fc;
+      flex: 1 1 200px;
+      padding: 1rem 1.2rem;
+      border-radius: 14px;
+      border-left: 4px solid #e3b34c;
+      font-size: 0.92rem;
+      color: #20303e;
+    }
+
+    .feature-item strong {
+      display: block;
+      font-weight: 500;
+      color: #1b273f;
+      margin-bottom: 0.25rem;
+    }
+
+    .faq-mini {
+      background: #f9fafc;
+      border-radius: 18px;
+      padding: 1.8rem 2rem;
+      margin: 1.8rem 0 2rem;
+      border: 1px solid #e9edf3;
+    }
+
+    .faq-mini h3 {
+      font-weight: 500;
+      font-size: 1.2rem;
+      color: #1b273f;
+      margin-bottom: 0.8rem;
+    }
+
+    .faq-mini p {
+      font-size: 0.92rem;
+      margin-bottom: 0.8rem;
+    }
+
+    .faq-mini p:last-child {
+      margin-bottom: 0;
+    }
+
+    .faq-mini .q {
+      font-weight: 500;
+      color: #1f2b3e;
+    }
+
+    .faq-mini .ans {
+      color: #30445c;
+    }
+
+    .footer-note {
+      text-align: center;
+      padding: 2.5rem 1rem 3rem;
+      border-top: 1px solid #dce2ea;
+      margin-top: 1rem;
+      color: #50647a;
+      font-size: 0.9rem;
+    }
+
+    .footer-note a {
+      color: #c48a28;
+      text-decoration: none;
+      font-weight: 400;
+      border-bottom: 1px dotted #c48a28;
+    }
+
+    .footer-note a:hover {
+      color: #9f6d1b;
+      border-bottom: 1px solid #9f6d1b;
+    }
+
+    /* 响应式 */
+    @media (max-width: 640px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      .hero .sub {
+        font-size: 0.95rem;
+      }
+      .main-container {
+        padding: 2rem 1.2rem 1.5rem;
+      }
+      .intro-card {
+        padding: 1.6rem 1.4rem;
+      }
+      .feature-grid {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 深色头图 -->
+  <section class="hero">
+    <h1>问鼎·稳定入口</h1>
+    <div class="sub">平台导览 <i>·</i> 从页面说明开始</div>
+  </section>
+
+  <!-- 浅色正文区 -->
+  <div class="main-container">
+
+    <!-- 第一段：背景说明 + 稳定接入 -->
+    <div class="intro-card">
+      <h2>平台背景与接入</h2>
+      <p>
+        <strong>问鼎娱乐</strong> 自搭建以来，一直以技术架构的稳定性作为服务基础。无论是日常访问还是峰值时段，其背后采用多层冗余与智能调度，确保每位用户都能获得一致的体验。从页面加载到内容交互，每一个环节都经过了细致的压力测试与优化。对于长期关注数字娱乐平台的用户而言，稳定的入口意味着更少的中断和更流畅的浏览过程。
+      </p>
+      <p>
+        作为一站式的综合页面，<a href="https://portal-wd.com">问鼎娱乐</a> 在信息组织和引导上也做了大量梳理。您可以通过上方入口直接访问服务，后续段落将进一步介绍平台的设计思路和使用场景。
+      </p>
+    </div>
+
+    <!-- 第二段：自然介绍 + 特点卡片 -->
+    <div class="intro-card">
+      <h2>场景与页面结构</h2>
+      <p>
+        每一次打开站点，用户首先接触到的是清晰的功能分区：从资讯速览到模块导航，均采用扁平化布局，减少跳转层级。针对不同终端，响应式适配保证了手机与桌面端都能获得一致的浏览节奏。在内容呈现上，问鼎娱乐 强调信息密度与视觉呼吸的平衡，避免过度堆砌，让注意力可以自然聚焦。
+      </p>
+
+      <div class="feature-grid">
+        <div class="feature-item">
+          <strong>接入稳定性</strong>
+          多节点负载均衡，故障自动迁移，页面可用性持续保持在较高水平。
+        </div>
+        <div class="feature-item">
+          <strong>内容导览</strong>
+          首页集成常用模块入口，减少反复查找，提升到达效率。
+        </div>
+        <div class="feature-item">
+          <strong>轻量设计</strong>
+          基于 CSS 弹性布局与渐进增强，弱网环境也能快速渲染主体内容。
+        </div>
+      </div>
+    </div>
+
+    <!-- 第三段：承接上文 + FAQ 摘要 -->
+    <div class="intro-card">
+      <h2>常见问题摘录</h2>
+      <p>
+        基于过往用户反馈，我们整理了部分关于访问与页面的基础说明，帮助新用户更快熟悉环境。
+      </p>
+
+      <div class="faq-mini">
+        <h3>FAQ 摘要</h3>
+        <p><span class="q">Q：</span><span class="ans">页面加载缓慢或白屏怎么办？</span><br>
+        <span class="ans">—— 建议先检查本地网络，或尝试更换 DNS。多数情况与运营商路由有关，平台本身具备多线路容错。</span></p>
+        <p><span class="q">Q：</span><span class="ans">移动端与 PC 端内容是否一致？</span><br>
+        <span class="ans">—— 主体内容完全相同，仅针对屏幕尺寸调整了排版与交互元素的大小，确保操作区域友好。</span></p>
+        <p><span class="q">Q：</span><span class="ans">如何确认当前访问的是官方页面？</span><br>
+        <span class="ans">—— 官方唯一域名为 portal-wd.com ，请认准地址栏。如有疑问可对比页面底部的版权与版本标识。</span></p>
+      </div>
+
+      <p style="margin-top: 0.6rem;">
+        以上只是部分常见场景，更多关于功能与更新的说明，您可以直接通过 <a href="https://portal-wd.com">问鼎娱乐</a> 首页获取。
+      </p>
+    </div>
+
+    <!-- 页尾访问提示 -->
+    <div class="footer-note">
+      <p style="margin-bottom: 0.5rem;">本页面为杂志专题式介绍，旨在帮助用户了解平台背景、页面结构与访问方式。</p>
+      <p>如需直接进入服务，可使用上方链接：<a href="https://portal-wd.com">问鼎娱乐</a> · 稳定接入，从页面开始。</p>
+      <p style="margin-top: 1rem; opacity: 0.65;">© 2025 · 问鼎娱乐 · 仅提供信息说明</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
